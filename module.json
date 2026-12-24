@@ -1,0 +1,58 @@
+{
+  "module_id": "freebird.manual-derivation-extensions.finrep",
+  "module_type": "advanced_processing",
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "output_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "logical_transformation_rule",
+      "row_selector": "rows freebird.manual-derivations.shared lacks",
+      "sha256": "15357861a8f394b98e4d5c0053a0294adf2b0b1753c34b16d3b669b5a41b03ee"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/routine.csv",
+      "output_file": "artefacts/smcubes_artefacts/routine.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "routine",
+      "row_selector": "rows freebird.manual-derivations.shared lacks",
+      "sha256": "117da821ab6db1dfe2fdf2770127541ede2e7f60daf9383f032787cc7f92aef7"
+    },
+    {
+      "source_file": "resources/derivation_files/manually_generated/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_SHRT_PSTN_ACCNTNG_CLSSFCTN_derived.py",
+      "output_file": "resources/derivation_files/manually_generated/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_SHRT_PSTN_ACCNTNG_CLSSFCTN_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "authored field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "7ebd85b290bb7ec3e49bf0a7c20b2d50774821bd34c0498b6d42ab93a70dc1af"
+    }
+  ],
+  "notes": [
+    "What this release adds to freebird.manual-derivations.shared, which stay as published.",
+    "v1.2.1 (2026-12-23): the copyright and EPL-2.0 licence header comment is removed from 1 Python file; the code is unchanged. The repository is licensed under the Apache License 2.0 (LICENSE)."
+  ],
+  "artefact_paths": "module",
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.manual-derivations.shared"
+    ]
+  },
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.manual-derivations.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivation-extensions.finrep",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.manual-derivations.shared"
+  }
+}

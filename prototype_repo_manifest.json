@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "smcubes_standard": "2.0",
+  "modules": [
+    {
+      "module_id": "freebird.manual-derivation-extensions.finrep",
+      "version": "v1.3.0",
+      "path": ".",
+      "dependency_types": {
+        "derived_from": [],
+        "references": [
+          "freebird.manual-derivations.shared"
+        ]
+      }
+    },
+    {
+      "module_id": "freebird.manual-derivations.shared",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivations.shared",
+        "branch": "v1.3.0",
+        "commit": "933422d2740e2cf401d4c70d635e9f541ef8a5fe",
+        "path": "."
+      }
+    }
+  ]
+}
